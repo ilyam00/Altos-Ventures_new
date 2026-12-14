@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Altos Ventures — Venture Differently</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page" id="top">
+    <!-- header -->
+    <header class="header">
+      <div class="header__left">
+        <a href="#top" class="logo-box">altos</a>
+        <span class="header__brand">ventures</span>
+      </div>
+      <div class="header__right">
+        <span class="header__tagline">venture differently</span>
+        <button class="burger" type="button" aria-label="open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="main navigation">
+        <a href="#purpose">purpose</a>
+        <a href="#portfolio">portfolio</a>
+        <a href="#philosophy">philosophy</a>
+        <a href="#people">people</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- hero -->
+      <section class="hero">
+        <div class="hero__image">
+          <img src="img/hero.jpg" alt="geometric shapes" />
+        </div>
+        <div class="hero__content">
+          <h1 class="hero__title">we invest in<br />fundamentals</h1>
+          <div class="hero__dots" role="tablist" aria-label="hero slides">
+            <button class="dot is-active" type="button" aria-label="slide 1" aria-pressed="true"></button>
+            <button class="dot" type="button" aria-label="slide 2" aria-pressed="false"></button>
+            <button class="dot" type="button" aria-label="slide 3" aria-pressed="false"></button>
+            <button class="dot" type="button" aria-label="slide 4" aria-pressed="false"></button>
+            <button class="dot" type="button" aria-label="slide 5" aria-pressed="false"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- purpose -->
+      <section class="section purpose" id="purpose">
+        <div class="section__head">
+          <h2 class="section__label">purpose</h2>
+        </div>
+
+        <div class="purpose__list">
+          <div class="purpose__item is-active">
+            <h3 class="purpose__title">Purpose Driven</h3>
+            <p class="purpose__desc">
+              We are privileged to invest on behalf of institutional investors, most with charitable, educational, or non-profit missions. Serving entrepreneurs is a calling for us, and we look to partner with companies with an equally strong sense of purpose.
+            </p>
+          </div>
+
+          <div class="purpose__item">
+            <h3 class="purpose__title">Founder Oriented</h3>
+            <p class="purpose__desc">
+              The world's most iconic companies have been built and run by founders. We prefer to partner with management with an ownership mentality – leaders with a vision for the future, creating value for all stakeholders, with an eye on the bottom line.
+            </p>
+          </div>
+
+          <div class="purpose__item">
+            <h3 class="purpose__title">Fundamentals Focused</h3>
+            <p class="purpose__desc">
+              We make initial investments in early-stage companies tackling emerging consumer and enterprise opportunities. We look to partner with management to build world-class businesses based on strong operating fundamentals and attractive unit economics.
+            </p>
+          </div>
+
+          <div class="purpose__item">
+            <h3 class="purpose__title">Uncommonly Patient</h3>
+            <p class="purpose__desc">
+              We are known for our uncommonly patient approach to building companies. We look for opportunities to deepen our relationships with high-performing companies, and can make significant capital commitments more than a decade after our initial investment.
+            </p>
+          </div>
+
+          <div class="purpose__item">
+            <h3 class="purpose__title">Contrarian by Nature</h3>
+            <p class="purpose__desc">
+              We don't chase trends or hot sectors. We work from first principles, evaluating each team, company and market on its independent merits. We avoid overfunded areas and prefer companies taking idiosyncratic approaches to solving big problems.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- portfolio -->
+      <section class="section portfolio" id="portfolio">
+        <div class="section__head">
+          <h2 class="section__label">portfolio</h2>
+        </div>
+
+        <div class="portfolio__grid-wrap">
+          <div class="portfolio__left">
+            <div class="portfolio__tabs">
+              <button class="portfolio__tab is-active" type="button" data-tab="americas">americas</button>
+              <button class="portfolio__tab" type="button" data-tab="asia">asia</button>
+              <button class="portfolio__tab" type="button" data-tab="exited">exited</button>
+            </div>
+
+            <div class="portfolio__table" id="portfolioTable">
+              <div class="portfolio__cell">airspace link</div>
+              <div class="portfolio__cell">bench</div>
+              <div class="portfolio__cell">bitfinder</div>
+              <div class="portfolio__cell">brightedge</div>
+              <div class="portfolio__cell">csc generation</div>
+              <div class="portfolio__cell">candex</div>
+              <div class="portfolio__cell">chairish</div>
+              <div class="portfolio__cell">chowbus</div>
+            </div>
+
+            <div class="portfolio__footer">
+              <button class="scroll-btn" type="button" id="portfolioMoreBtn">scroll <span>&rsaquo;</span></button>
+            </div>
+          </div>
+
+          <div class="portfolio__right">
+            <div class="company-showcase">
+              <img src="img/hyperconnect.png" alt="hyperconnect" class="company-showcase__logo" />
+              <p class="company-showcase__caption">acquired by match group (nasdaq:mtch) in 2021</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- philosophy -->
+      <section class="section philosophy" id="philosophy">
+        <div class="section__head">
+          <h2 class="section__label">philosophy</h2>
+        </div>
+
+        <div class="philosophy__layout">
+          <nav class="philosophy__nav" aria-label="philosophy articles">
+            <button class="philosophy__btn" type="button" data-article="know">How Do You Know?</button>
+            <button class="philosophy__btn is-active" type="button" data-article="foxes">Foxes and Hedgehogs</button>
+            <button class="philosophy__btn" type="button" data-article="lotto">Venture Lotto</button>
+            <button class="philosophy__btn" type="button" data-article="vertical">Vertical Markets: A Trillion Dollar Opportunity</button>
+            <button class="philosophy__btn" type="button" data-article="advantage">Beyond Competitive Advantage</button>
+            <button class="philosophy__btn" type="button" data-article="paradox">Paradox of the Power Law in Venture Capital</button>
+            <button class="philosophy__btn" type="button" data-article="seriesb">The Series B Trap – And How to Avoid It</button>
+            <button class="philosophy__btn" type="button" data-article="archive">Full Archive</button>
+          </nav>
+
+          <article class="philosophy__article" id="philosophyArticle">
+            <h3 class="article__title">Foxes and Hedgehogs</h3>
+            <p class="article__meta">Entrepreneurship &nbsp;/&nbsp; Efficiency &nbsp;/&nbsp; Management</p>
+
+            <p>“The fox knows many things; the hedgehog knows one big thing.”</p>
+            <p>– Archilochus, 8th century BC</p>
+            <p>
+              For centuries, writers, poets and philosophers have pondered the dichotomy of the Fox and the Hedgehog. In a business context, we first read about these characters in the book “Good to Great.” According to its author, Jim Collins,
+            </p>
+            <p>
+              “the fox is a cunning creature, able to devise a myriad of strategies for sneak attacks upon the hedgehog...Fast, sleek, beautiful, fleet of foot, and crafty – the fox looks like the sure winner. The hedgehog on the other hand, is a dowdier creature...He waddles along, going about his simple day, searching for lunch and taking care of his home...(but) despite the greater cunning of the fox, the hedgehog always wins.”
+            </p>
+            <p>
+              In our business, we’ve also thought about the Fox and the Hedgehog – and by observing them carefully, we’ve learned a few things. (The following comments may seem unconventional and a bit tongue in cheek, but based on real life characters in Silicon Valley).
+            </p>
+            <p>
+              Foxes tend to be serial entrepreneurs. Hedgehogs tend to stay at one company forever. (Some people must think that Hedgehogs are related to dinosaurs).
+            </p>
+            <p>
+              Foxes are very smart and quick on their feet. In meetings, if VCs try to nail them with tough questions, they will fire back great answers. Hedgehogs don’t like meetings (especially with VCs).
+            </p>
+            <p>
+              Foxes are well connected and excel at various games played in Silicon Valley and on Sand Hill Road. Naturally, Foxes are great at raising capital – they thrive in bubble markets. Hedgehogs would rather bootstrap – they do far better during the inevitable crashes.
+            </p>
+
+            <a href="#philosophy" class="article__more">Read More</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- people -->
+      <section class="section people" id="people">
+        <div class="section__head">
+          <h2 class="section__label">people</h2>
+        </div>
+
+        <div class="people__grid">
+          <div class="person">
+            <img src="img/person-1.jpg" alt="han kim" />
+            <div class="person__name">han kim</div>
+          </div>
+          <div class="person">
+            <img src="img/person-2.jpg" alt="anthony lee" />
+            <div class="person__name">anthony lee</div>
+          </div>
+          <div class="person">
+            <img src="img/person-3.jpg" alt="ho nam" />
+            <div class="person__name">ho nam</div>
+          </div>
+          <div class="person">
+            <img src="img/person-4.jpg" alt="hee-eun (baki) park" />
+            <div class="person__name">hee-eun (baki) park</div>
+          </div>
+
+          <div class="person">
+            <img src="img/person-5.jpg" alt="moon-suk (moon) oh" />
+            <div class="person__name">moon-suk (moon) oh</div>
+          </div>
+          <div class="person">
+            <img src="img/person-6.jpg" alt="brittany hargest" />
+            <div class="person__name">brittany hargest</div>
+          </div>
+          <div class="person">
+            <img src="img/person-7.jpg" alt="richard song" />
+            <div class="person__name">richard song</div>
+          </div>
+          <div class="person">
+            <img src="img/person-8.jpg" alt="tae yoon" />
+            <div class="person__name">tae yoon</div>
+          </div>
+
+          <div class="person">
+            <img src="img/person-9.jpg" alt="jim dai" />
+            <div class="person__name">jim dai</div>
+          </div>
+          <div class="person">
+            <img src="img/person-10.jpg" alt="dillon krasnigor" />
+            <div class="person__name">dillon krasnigor</div>
+          </div>
+          <div class="person">
+            <img src="img/person-11.jpg" alt="juseub yoon" />
+            <div class="person__name">juseub yoon</div>
+          </div>
+          <div class="person">
+            <img src="img/person-12.jpg" alt="justin chiu" />
+            <div class="person__name">justin chiu</div>
+          </div>
+
+          <div class="person">
+            <img src="img/person-13.jpg" alt="tony di bona" />
+            <div class="person__name">tony di bona</div>
+          </div>
+          <div class="person">
+            <img src="img/person-14.jpg" alt="rick arnold" />
+            <div class="person__name">rick arnold</div>
+          </div>
+          <div class="person">
+            <img src="img/person-15.jpg" alt="yoonsik koong" />
+            <div class="person__name">yoonsik koong</div>
+          </div>
+          <div class="person">
+            <img src="img/person-16.jpg" alt="inkyoung park" />
+            <div class="person__name">inkyoung park</div>
+          </div>
+
+          <div class="person">
+            <img src="img/person-17.jpg" alt="ashley pearson" />
+            <div class="person__name">ashley pearson</div>
+          </div>
+          <div class="person">
+            <img src="img/person-18.jpg" alt="hyejin kim" />
+            <div class="person__name">hyejin kim</div>
+          </div>
+          <div class="person">
+            <img src="img/person-19.jpg" alt="helen lee" />
+            <div class="person__name">helen lee</div>
+          </div>
+          <div class="person">
+            <img src="img/person-20.jpg" alt="rinad hawit" />
+            <div class="person__name">rinad hawit</div>
+          </div>
+
+          <div class="person">
+            <img src="img/person-21.jpg" alt="kyoungbum kim" />
+            <div class="person__name">kyoungbum kim</div>
+          </div>
+          <div class="person">
+            <img src="img/person-22.jpg" alt="hanseul park" />
+            <div class="person__name">hanseul park</div>
+          </div>
+          <div class="person">
+            <img src="img/person-23.jpg" alt="ram gupta" />
+            <div class="person__name">ram gupta</div>
+          </div>
+          <div class="person">
+            <img src="img/person-24.jpg" alt="ken rudin" />
+            <div class="person__name">ken rudin</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer__info">
+        <p class="footer__copy">© 2021 altos ventures management, inc. all rights reserved.</p>
+        <p class="footer__disclaimer">
+          the portfolio companies included herein do not represent all of the portfolio companies purchased, sold or recommended for funds advised by altos ventures management, inc. the reader should not assume that an investment in the portfolio companies identified was or will be profitable.
+        </p>
+      </div>
+      <a href="#top" class="footer__next" aria-label="back to top">&rarr;</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
